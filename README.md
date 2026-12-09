@@ -8,4 +8,3 @@ Estou constantemente aprendendo e aprimorando meus conhecimentos em programaçã
 
 - [Linkedin](https://www.linkedin.com/in/nicolascalegari/)
 - [Credly by Pearson](https://www.credly.com/users/nicolas-calegari/badges/credly)
- <!--- [Beecrowd](https://judge.beecrowd.com/pt/profile/1272344) -->
