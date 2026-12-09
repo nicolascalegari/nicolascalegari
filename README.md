@@ -7,5 +7,5 @@ Estou constantemente aprendendo e aprimorando meus conhecimentos em programaçã
 🚀 Sempre buscando aprender, criar e evoluir!
 
 - [Linkedin](https://www.linkedin.com/in/nicolascalegari/)
-- [Badges](https://www.credly.com/users/nicolas-calegari/badges/credly)
-- <!--[Beecrowd](https://judge.beecrowd.com/pt/profile/1272344) -->
+- [Credly by Pearson](https://www.credly.com/users/nicolas-calegari/badges/credly)
+ <!--- [Beecrowd](https://judge.beecrowd.com/pt/profile/1272344) -->
